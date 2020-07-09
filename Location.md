@@ -40,4 +40,8 @@ An example rdf of patient registry dataset
 
 ```ttl
 
+ejp:PatientRegistryDataset_ErdriDOR_2478_Organisation_Location
+            a        ejp:Location ;
+                     ejp:country  "GERMANY" .
+
 ```
