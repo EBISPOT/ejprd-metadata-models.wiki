@@ -35,10 +35,10 @@ The model is based on and builds on existing standards, such as the [European Ra
 There are three modules in this pipeline: The first is the metadata model which captures the features of the Virtual platform for the EJPRD Catalog of catalogs showing the entity relationship diagrams Virtual Platform Model. The metadata consists of the following: 
 
 ### Virtual Platform Model 
-* [CatalogOfRegistries](https://github.com/EBISPOT/ejprd-metadata-models/wiki/CatalogOfRegistries)
-* [PatientRegistryDataset](https://github.com/EBISPOT/ejprd-metadata-models/wiki/PatientRegistryDataset)
-* [DiseaseCode](https://github.com/EBISPOT/ejprd-metadata-models/wiki/DiseaseCode)
-* [DiseaseCodeSystem](https://github.com/EBISPOT/ejprd-metadata-models/wiki/DiseaseCodeSystem)
+* [Catalog of Registries](https://github.com/EBISPOT/ejprd-metadata-models/wiki/CatalogOfRegistries)
+* [Patient Registry Dataset](https://github.com/EBISPOT/ejprd-metadata-models/wiki/PatientRegistryDataset)
+* [Disease Code](https://github.com/EBISPOT/ejprd-metadata-models/wiki/DiseaseCode)
+* [Disease Code System](https://github.com/EBISPOT/ejprd-metadata-models/wiki/DiseaseCodeSystem)
 * [Organisation](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Organisation)
 * [Location](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Location)
 
