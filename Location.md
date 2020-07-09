@@ -36,7 +36,7 @@ ejp-s:LocationShape
 
 ### Example turtle
 
-An example rdf of patient registry dataset
+An example rdf of location
 
 ```ttl
 
