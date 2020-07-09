@@ -1,5 +1,3 @@
-Welcome to the ejprd-metadata-models wiki!
-
 # EJPRD Virtual platform Metadata Model for registries, biobanks, catalogs and bio-tools
 
 
