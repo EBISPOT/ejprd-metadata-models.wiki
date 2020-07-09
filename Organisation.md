@@ -50,4 +50,8 @@ An example rdf of patient registry dataset
 
 ```ttl
 
+ejp:ErdriDOR  a      ejp:Organisation ;
+        dct:spatial  ejp:ErdriDOR_Location ;
+        foaf:page    "https://eu-rd-platform.jrc.ec.europa.eu/erdridor/" .
+
 ```
