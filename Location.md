@@ -23,11 +23,11 @@ Location
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 ejp-s:LocationShape
-a rdfs:Class, sh:NodeShape ;
-sh:nodeKind sh:IRI ;
-sh:targetClass ejp:Location ;
-rdfs:label "Location" ;
-rdfs:subClassOf rdfs:Resource .
+     a rdfs:Class, sh:NodeShape ;
+       sh:nodeKind sh:IRI ;
+       sh:targetClass ejp:Location ;
+       rdfs:label "Location" ;
+       rdfs:subClassOf rdfs:Resource .
 ```
 
 
