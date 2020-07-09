@@ -45,7 +45,7 @@ sh:property [
 
 ### Example turtle
 
-An example rdf of patient registry dataset
+An example rdf of Disease Code 
 
 ```ttl
 
