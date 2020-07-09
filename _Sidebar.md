@@ -1,5 +1,5 @@
 * [Home](https://github.com/EBISPOT/ejprd-metadata-models/wiki)
-* [Modelling Process]()
+* Modelling Process
   * [Proposed EJPRD-Ontology](https://github.com/EBISPOT/EJP-Ontology/releases/tag/19-11-2019)
 * Metadata Modules
   * [Catalog of Registries](https://github.com/EBISPOT/ejprd-metadata-models/wiki/CatalogOfRegistries)
