@@ -2,7 +2,7 @@
 
 <p align="center"> 
     <a href="https://drive.google.com/drive/u/0/folders/1iSQSKGxFgNqMXU_1p_vLaJSGSTm6zV7c" target="_blank">
-        <img src="https://github.com/EBISPOT/ejprd-metadata-models/blob/master/images/ejprd-resources.png"> 
+        <img src="https://github.com/EBISPOT/ejprd-metadata-models/blob/master/images/vp_model.gif"> 
     </a>
 </p>
 
