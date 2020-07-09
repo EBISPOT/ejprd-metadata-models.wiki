@@ -41,8 +41,6 @@ An example rdf of patient registry dataset
 @prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
 
 
-
-
 ejp:PatientRegistryDataset_ErdriDOR_2478
         a                       ejp:PatientRegistryDataset ;
         dct:publisher           ejp:PatientRegistryDataset_ErdriDOR_2478_Organisation ;
