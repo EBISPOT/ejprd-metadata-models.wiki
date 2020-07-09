@@ -4,7 +4,7 @@
 
 ## What is EJPRD 
 ***
-The [European Joint Programme (EJP) for Rare Disease](http://www.ejprarediseases.org) vitual platform is focus on making the rare diseases resources (consisting of Biobanks, Catalogs, BioTools etc) data discoverable  and interoperable for the rare diseases research.   
+The [European Joint Programme (EJP) for Rare Disease](http://www.ejprarediseases.org) virtual platform is focus on making the rare diseases resources (consisting of Biobanks, Catalogs, BioTools etc) data discoverable  and interoperable for the rare diseases research.   
 ***
 
 
