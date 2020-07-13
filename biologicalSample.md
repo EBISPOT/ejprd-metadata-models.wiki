@@ -58,13 +58,16 @@
 }
 ```
 
+### ShEx
 ```ShEx
 
-### ShEx
+
 
 
 ```
 
-```turtle
+
 ### Example turtle
+```turtle
+
 ```
