@@ -1,8 +1,8 @@
 ### Metadata model figure
 
-<p align="center"> 
+<p align="center">
     <a href="https://drive.google.com/drive/u/0/folders/1iSQSKGxFgNqMXU_1p_vLaJSGSTm6zV7c" target="_blank">
-        <img src="https://github.com/EBISPOT/ejprd-metadata-models/blob/master/images/ejprd-resources.png"> 
+        <img src="https://github.com/EBISPOT/ejprd-metadata-models/blob/master/images/ejprd-resources.png">
     </a>
 </p>
 
@@ -31,7 +31,7 @@ ejp-s:CatalogOfRegistriesShape
         sh:path dct:publisher ;
         sh:name "Organisation" ;
         sh:description "The organisation that published a catalog of registries." ;
-        sh:class ejp:Organisation; 
+        sh:class ejp:Organisation;
         sh:node ejp-s:OrganisationShape ;
         sh:maxCount 1 ;
         sh:minCount 1 ;
@@ -40,11 +40,11 @@ ejp-s:CatalogOfRegistriesShape
         sh:path dcat:dataset ;
         sh:name "patientRegistryDataset" ;
         sh:description "A patient registry dataset." ;
-        sh:class ejp:PatientRegistryDataset; 
+        sh:class ejp:PatientRegistryDataset;
         sh:node ejp-s:PatientRegistryDatasetShape;
         sh:minCount 1 ;
     ] .
-     
+
 ejp-s:OrganisationShape
     a rdfs:Class, sh:NodeShape ;
     sh:nodeKind sh:IRI;
@@ -61,7 +61,7 @@ ejp-s:OrganisationShape
         sh:maxCount 1 ;
         sh:minCount 1 ;
     ] .
-    
+
 ejp-s:PatientRegistryDatasetShape
     a rdfs:Class, sh:NodeShape ;
     sh:nodeKind sh:IRI;
@@ -88,12 +88,12 @@ ejp-s:PatientRegistryDatasetShape
         sh:path dct:publisher ;
         sh:name "Organisation" ;
         sh:description "The organisation that published a catalog of registries." ;
-        sh:class ejp:Organisation; 
+        sh:class ejp:Organisation;
         sh:node ejp-s:OrganisationShape ;
         sh:maxCount 1 ;
         sh:minCount 1 ;
     ] .
-    
+
 ejp-s:DiseaseCodeShape
     a rdfs:Class, sh:NodeShape ;
     sh:nodeKind sh:IRI;
@@ -154,6 +154,6 @@ ejp:CatalogOfRegistries_ErdriDOR
         a                   ejp:CatalogOfRegistries ;
         dct:publisher       ejp:ErdriDOR ;
         dct:title           "ERDRI.dor" , "European Directory of Registries" ;
-        dcat:dataset        ejp:PatientRegistryDataset_ErdriDOR_2444 , ejp:PatientRegistryDataset_ErdriDOR_4505 , ejp:PatientRegistryDataset_ErdriDOR_4353 , ejp:PatientRegistryDataset_ErdriDOR_4485 , ejp:PatientRegistryDataset_ErdriDOR_4529 , ejp:PatientRegistryDataset_ErdriDOR_4607 , ejp:PatientRegistryDataset_ErdriDOR_2151 , ejp:PatientRegistryDataset_ErdriDOR_2424 , ejp:PatientRegistryDataset_ErdriDOR_2514 , ejp:PatientRegistryDataset_ErdriDOR_2501 , ejp:PatientRegistryDataset_ErdriDOR_2935 , ejp:PatientRegistryDataset_ErdriDOR_2208 , ejp:PatientRegistryDataset_ErdriDOR_4201 , ejp:PatientRegistryDataset_ErdriDOR_2210 , ejp:PatientRegistryDataset_ErdriDOR_4601 , ejp:PatientRegistryDataset_ErdriDOR_2484 , ejp:PatientRegistryDataset_ErdriDOR_2851 , ejp:PatientRegistryDataset_ErdriDOR_4605 , ejp:PatientRegistryDataset_ErdriDOR_2427 , ejp:PatientRegistryDataset_ErdriDOR_4351 , ejp:PatientRegistryDataset_ErdriDOR_2001 , ejp:PatientRegistryDataset_ErdriDOR_4560 , ejp:PatientRegistryDataset_ErdriDOR_2665 , ejp:PatientRegistryDataset_ErdriDOR_4301 , ejp:PatientRegistryDataset_ErdriDOR_4531 , ejp:PatientRegistryDataset_ErdriDOR_2205 , ejp:PatientRegistryDataset_ErdriDOR_2478 , ejp:PatientRegistryDataset_ErdriDOR_2401 , ejp:PatientRegistryDataset_ErdriDOR_2548 , ejp:PatientRegistryDataset_ErdriDOR_2918 , ejp:PatientRegistryDataset_ErdriDOR_2901 , ejp:PatientRegistryDataset_ErdriDOR_2923 , ejp:PatientRegistryDataset_ErdriDOR_2910 , ejp:PatientRegistryDataset_ErdriDOR_2659 , ejp:PatientRegistryDataset_ErdriDOR_2201 , ejp:PatientRegistryDataset_ErdriDOR_2904 , ejp:PatientRegistryDataset_ErdriDOR_3201 , ejp:PatientRegistryDataset_ErdriDOR_2343 , ejp:PatientRegistryDataset_ErdriDOR_4582 , ejp:PatientRegistryDataset_ErdriDOR_2927 , ejp:PatientRegistryDataset_ErdriDOR_2517 , ejp:PatientRegistryDataset_ErdriDOR_2405 , ejp:PatientRegistryDataset_ErdriDOR_2503 ; 
+        dcat:dataset        ejp:PatientRegistryDataset_ErdriDOR_2444 , ejp:PatientRegistryDataset_ErdriDOR_4505 , ejp:PatientRegistryDataset_ErdriDOR_4353 , ejp:PatientRegistryDataset_ErdriDOR_4485 , ejp:PatientRegistryDataset_ErdriDOR_4529 , ejp:PatientRegistryDataset_ErdriDOR_4607 , ejp:PatientRegistryDataset_ErdriDOR_2151 , ejp:PatientRegistryDataset_ErdriDOR_2424 , ejp:PatientRegistryDataset_ErdriDOR_2514 , ejp:PatientRegistryDataset_ErdriDOR_2501 , ejp:PatientRegistryDataset_ErdriDOR_2935 , ejp:PatientRegistryDataset_ErdriDOR_2208 , ejp:PatientRegistryDataset_ErdriDOR_4201 , ejp:PatientRegistryDataset_ErdriDOR_2210 , ejp:PatientRegistryDataset_ErdriDOR_4601 , ejp:PatientRegistryDataset_ErdriDOR_2484 , ejp:PatientRegistryDataset_ErdriDOR_2851 , ejp:PatientRegistryDataset_ErdriDOR_4605 , ejp:PatientRegistryDataset_ErdriDOR_2427 , ejp:PatientRegistryDataset_ErdriDOR_4351 , ejp:PatientRegistryDataset_ErdriDOR_2001 , ejp:PatientRegistryDataset_ErdriDOR_4560 , ejp:PatientRegistryDataset_ErdriDOR_2665 , ejp:PatientRegistryDataset_ErdriDOR_4301 , ejp:PatientRegistryDataset_ErdriDOR_4531 , ejp:PatientRegistryDataset_ErdriDOR_2205 , ejp:PatientRegistryDataset_ErdriDOR_2478 , ejp:PatientRegistryDataset_ErdriDOR_2401 , ejp:PatientRegistryDataset_ErdriDOR_2548 , ejp:PatientRegistryDataset_ErdriDOR_2918 , ejp:PatientRegistryDataset_ErdriDOR_2901 , ejp:PatientRegistryDataset_ErdriDOR_2923 , ejp:PatientRegistryDataset_ErdriDOR_2910 , ejp:PatientRegistryDataset_ErdriDOR_2659 , ejp:PatientRegistryDataset_ErdriDOR_2201 , ejp:PatientRegistryDataset_ErdriDOR_2904 , ejp:PatientRegistryDataset_ErdriDOR_3201 , ejp:PatientRegistryDataset_ErdriDOR_2343 , ejp:PatientRegistryDataset_ErdriDOR_4582 , ejp:PatientRegistryDataset_ErdriDOR_2927 , ejp:PatientRegistryDataset_ErdriDOR_2517 , ejp:PatientRegistryDataset_ErdriDOR_2405 , ejp:PatientRegistryDataset_ErdriDOR_2503 ;
         dcat:themeTaxonomy  <http://www.orphadata.org/data/ORDO/ordo_orphanet.owl> .
 ```
