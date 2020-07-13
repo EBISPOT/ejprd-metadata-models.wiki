@@ -19,7 +19,7 @@
 
   * [Catalog Patient Registry](https://github.com/EBISPOT/ejprd-metadata-models/wiki/catalogpatientregistry)
 
-  * [Biological Sample](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Catalog-Biobank)
+  * [Biological Sample](https://github.com/EBISPOT/ejprd-metadata-models/wiki/biologicalSamplePatient)
 
 
   * [Organisation](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Organisation1)
