@@ -16,7 +16,22 @@
 ### ShEx
 ```ShEx
 
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX sio: <http://semanticscience.org/resource/>
+PREFIX ejp-s: <http://purl.org/ejp-rd/vocabulary/>
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX ejp: <http://purl.org/ejp-rd/vocabulary/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
+
+ejp-s:codeShape {
+    ejp:id xsd:string  ;
+    sio:SIO_000811 xsd:string ;
+    rdfs:label xsd:string ;
+    ejp:descritpiton xsd:string
+
+}
 
 
 ```

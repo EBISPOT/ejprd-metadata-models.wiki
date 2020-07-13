@@ -10,7 +10,14 @@
 
 ### ShEx
 ```ShEx
+PREFIX ejp: <http://purl.org/ejp-rd/vocabulary/>
+PREFIX ejp-s: <http://purl.org/ejp-rd/metadata/shapes/>
+PREFIX xsd: <http://wwww3org/2001/XMLSchema#>
 
+
+ejp-s:catalog-BioBankShape  {
+      ejp:recruiting  xsd:string
+      }
 
 
 
