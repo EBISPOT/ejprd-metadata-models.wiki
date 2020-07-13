@@ -8,7 +8,7 @@
   * [Disease Code System](https://github.com/EBISPOT/ejprd-metadata-models/wiki/DiseaseCodeSystem)
   * [Organisation](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Organisation)
   * [Location](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Location)
-* [Additional Models]
+* [Additional Models]()
   * [Catalog](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Catalog)
 
   * [Catalog-Biobank](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Catalog-Biobank)
@@ -26,4 +26,13 @@
 
   * [Date Time](https://github.com/EBISPOT/ejprd-metadata-models/wiki/datetime)
 
-  
+  * [Property Value](https://github.com/EBISPOT/ejprd-metadata-models/wiki/propertyvalue)
+
+  * [Location](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Location1)
+
+
+  * [EUPID](https://github.com/EBISPOT/ejprd-metadata-models/wiki/eupid)
+
+  * [Coding System](https://github.com/EBISPOT/ejprd-metadata-models/wiki/codingsystem)
+
+  * [Code](https://github.com/EBISPOT/ejprd-metadata-models/wiki/code)
