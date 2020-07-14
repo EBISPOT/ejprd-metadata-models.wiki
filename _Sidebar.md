@@ -28,6 +28,8 @@
 
   * [Property Value](https://github.com/EBISPOT/ejprd-metadata-models/wiki/propertyvalue)
 
+  * [Patient Registry Dataset](https://github.com/EBISPOT/ejprd-metadata-models/wiki/PatientRegistryDataset)
+
   * [Location](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Location1)
 
 
