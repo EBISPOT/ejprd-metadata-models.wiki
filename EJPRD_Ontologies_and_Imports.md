@@ -1,4 +1,4 @@
-The EJPRD application ontology unifies the terms used in the metadata model and EJPRD resources, this table itemised the list of all the ontologies used in the EJPRD Metadata model. The first column has links to either download the ontology.
+The EJPRD application ontology unifies the terms used in the metadata model and EJPRD resources, this table itemised the list of all the ontologies used in the EJPRD Metadata model. The first column has links to ontologies download page however they have their slims  imported into the EJPRD Application Ontology. 
 
 
 
