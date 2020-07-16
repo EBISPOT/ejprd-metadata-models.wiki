@@ -1,6 +1,5 @@
-This table has a list of all the ontologies used in the CDE semantic model. The first column has links to either download the ontology or to browse it. The prefix links are not all resolvable. Some comments on the usage of ontologies or the prefixes of the ontologies as used in the model are also given.
+The EJPRD application ontology unifies the terms used in the metadata model and EJPRD resources, this table itemised the list of all the ontologies used in the EJPRD Metadata model. The first column has links to either download the ontology.
 
- 
 
 
 <table>
@@ -15,81 +14,50 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
   </tr>
   <tr>
-   <td><a href="https://raw.githubusercontent.com/obi-ontology/obi/v2019-11-12/obi.owl">Ontology for Biomedical Investigations (OBI)</a>
+   <td><a href="http://purl.obolibrary.org/obo/obi/2020-04-23/obi.owl">Ontology for Biomedical Investigations (OBI)</a>
    </td>
-   <td>http://purl.obolibrary.org/obo/
+   <td>http://purl.obolibrary.org/obo/obi.owl
    </td>
-   <td>obo
+   <td>obi
    </td>
-   <td> 
-   </td>
-  </tr>
-  <tr>
-   <td><a href="https://raw.githubusercontent.com/LUMC-BioSemantics/Rare-Disease-Semantic-Model/master/ontologies/rdc-meta.owl">RDConnect Ontology</a>
-   </td>
-   <td>http://rdf.biosemantics.org/ontologies/rd-connect/
-   </td>
-   <td>rdc-meta, rdc
-   </td>
-   <td>In the images the prefix is <em>rdc-meta</em> but in the ShEx and Turtle files the prefix is <em>rdc.</em>
+   <td>
    </td>
   </tr>
   <tr>
-   <td><a href="http://purl.obolibrary.org/obo/ncbitaxon.owl">NCBI Taxon</a>
+   <td><a href="http://purl.obolibrary.org/obo/ncit/releases/2019-11-26/ncit.owl">NCBI Taxon</a>
    </td>
-   <td>http://purl.obolibrary.org/obo/
+   <td>http://purl.obolibrary.org/obo/ncit.owl
    </td>
    <td>ncbi, obo
    </td>
    <td>In the images the prefix is <em>ncbi</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
-  <tr>
-   <td><a href="http://data.bioontology.org/ontologies/NCIT/submissions/88/download?apikey=8b5b7825-538d-40e0-9e9e-5ab9274a9aeb">National Cancer Institute Thesaurus (NCIT)</a>
+   <td><a href="http://purl.obolibrary.org/obo/duo/releases/2020-02-03/duo.owl">The Data Use Ontology (DUO)</a>
    </td>
-   <td>http://purl.obolibrary.org/obo/
+   <td>http://purl.obolibrary.org/obo/duo.owl
    </td>
-   <td>ncit, obo
+   <td>duo
    </td>
-   <td>In the images the prefix is <em>ncit</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
-   </td>
-  </tr>
-  <tr>
-   <td><a href="http://purl.bioontology.org/ontology/SNOMEDCT/">SNOMED CT</a>
-   </td>
-   <td>http://purl.bioontology.org/ontology/SNOMEDCT/
-   </td>
-   <td>snomedct
-   </td>
-   <td> 
+   <td>
    </td>
   </tr>
   <tr>
-   <td><a href="http://purl.bioontology.org/ontology/HL7/">HL7</a>
+   <td><a href="http://purl.obolibrary.org/obo/hp/releases/2020-06-08/hp.owl">Human Phenotype Ontology (HP)</a>
    </td>
-   <td>http://purl.bioontology.org/ontology/HL7/
+   <td>http://purl.obolibrary.org/obo/hp.owl
    </td>
-   <td>hl7
+   <td>hp
    </td>
-   <td> 
-   </td>
-  </tr>
-  <tr>
-   <td><a href="http://purl.obolibrary.org/obo/pato.owl">The Phenotype and Trait Ontology (PATO)</a>
-   </td>
-   <td>http://purl.obolibrary.org/obo/
-   </td>
-   <td>pato, obo
-   </td>
-   <td>In the images the prefix is <em>pato</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
+   <td>In the images the prefix is <em>hp</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
    </td>
   </tr>
   <tr>
-   <td><a href="http://bioportal.bioontology.org/ontologies/ORDO">Orphanet Rare Disease Ontology (ORDO)</a>
+   <td><a href="http://www.orpha.net/ontology/ORDO_en_3.0.owl">Orphanet Rare Disease Ontology (ORDO)</a>
    </td>
-   <td>http://www.orpha.net/ORDO/
+   <td>http://www.orpha.net/version3.0
    </td>
-   <td>orpha
+   <td>orphanet
    </td>
    <td>ORDO is only used in the image and not in the ShEx and Turtle files.
    </td>
@@ -101,47 +69,37 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>loinc
    </td>
-   <td> 
+   <td>
    </td>
   </tr>
   <tr>
-   <td><a href="https://raw.githubusercontent.com/micheldumontier/semanticscience/master/ontology/sio/release/sio-release.owl">Semantic science Ontology (SIO)</a>
+   <td><a href="http://semanticscience.org/ontology/sio/v1.45/sio-release.owl">Semantic science Ontology (SIO)</a>
    </td>
-   <td>http://semanticscience.org/resource/
+   <td>http://semanticscience.org/ontology/sio.owl
    </td>
    <td>sio
    </td>
-   <td> 
+   <td>
    </td>
   </tr>
   <tr>
-   <td><a href="http://www.ebi.ac.uk/efo/">Experimental Factor Ontology (EFO)</a>
+   <td><a href="http://www.ebi.ac.uk/efo/releases/v3.20.0/efo.owl">Experimental Factor Ontology (EFO)</a>
    </td>
-   <td>http://www.ebi.ac.uk/efo/
+   <td> http://www.ebi.ac.uk/efo/efo.owl
    </td>
    <td>efo
    </td>
-   <td> 
+   <td>
    </td>
   </tr>
   <tr>
-   <td><a href="http://purl.obolibrary.org/obo/vario.owl">Variation Ontology (VariO)</a>
-   </td>
-   <td>http://purl.obolibrary.org/obo/
-   </td>
-   <td>vario, obo
-   </td>
-   <td>In the images the prefix is <em>vario</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
-   </td>
-  </tr>
-  <tr>
-   <td><a href="http://purl.obolibrary.org/obo/omit.owl">Ontology for miRNA Target (OMIT)</a>
+   <td><a href="http://purl.obolibrary.org/obo/omiabis">Ontologised Minimum Information About BIobank data Sharing (OMIABIS) </a>
    </td>
    <td>http://purl.obolibrary.org/obo/
    </td>
    <td>omit
    </td>
-   <td>OMIT is the ‘Disease history and diagnosis’ module image, but is not in ShEx or Turtle files
+   <td>OMIABIS is the ‘Ontologised Minimum Information About BIobank data Sharing
    </td>
   </tr>
   <tr>
@@ -155,13 +113,13 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
   </tr>
   <tr>
-   <td><a href="http://purl.obolibrary.org/obo/ico.owl">Informed Consent Ontology (ICO)</a>
+   <td><a href=" http://edamontology.org">Informed Consent Ontology (EDAM)</a>
    </td>
-   <td>http://purl.obolibrary.org/obo/
+   <td> http://edamontology.org
    </td>
    <td>ico, obo
    </td>
-   <td>In the images the prefix is <em>ico</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
+   <td>EDAM is a simple ontology of well established, familiar concepts that are prevalent within bioinformatics, including types of data and data identifiers, data formats, operations and topics.
    </td>
   </tr>
   <tr>
@@ -201,7 +159,7 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>rdf
    </td>
-   <td> 
+   <td>
    </td>
   </tr>
   <tr>
@@ -231,38 +189,9 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>dct
    </td>
-   <td> 
+   <td>
    </td>
   </tr>
-  <tr>
-   <td><a href="http://purl.obolibrary.org/obo/ero.owl">Eagle-I Research Resource (ERO)</a>
-   </td>
-   <td>http://purl.obolibrary.org/obo/
-   </td>
-   <td>ero, obo
-   </td>
-   <td>In the images the prefix is <em>ero</em> but in the ShEx and Turtle files the prefix is <em>obo.</em>
-   </td>
-  </tr>
-  <tr>
-   <td><a href="https://www.wikidata.org/">WikiData</a>
-   </td>
-   <td>https://www.wikidata.org/wiki/
-   </td>
-   <td>wiki, wdp
-   </td>
-   <td>In the images the prefix is <em>wiki</em> but in the ShEx and Turtle files the prefix is <em>wdp.</em> We also need to discuss if we need to use this since it is not an ontology
-   </td>
-  </tr>
-  <tr>
-   <td><a href="http://www.w3.org/ns/prov">Provenance Ontology (PROV-O)</a>
-   </td>
-   <td>http://www.w3.org/ns/prov#
-   </td>
-   <td>prov
-   </td>
-   <td> 
-   </td>
   </tr>
   <tr>
    <td><a href="https://www.w3.org/2001/XMLSchema">XML Schema Definition (XSD)</a>
@@ -271,18 +200,14 @@ This table has a list of all the ontologies used in the CDE semantic model. The 
    </td>
    <td>xsd
    </td>
-   <td> 
+   <td>
    </td>
   </tr>
 </table>
 
 
- 
 
- 
+
+
 
 ### Notes
-
-In some cases the prefixes on ontologies are tied to the OBO foundry. In these cases we make a decision to use readable prefixes for the images and keep it _obo_ for the files.
-
-In cases where the term ids are numbers we could also use (human-readable) labels for the images and the identifiers for the ShEx and Turtle files.
