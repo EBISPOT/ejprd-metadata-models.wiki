@@ -35,7 +35,7 @@
 
   * [Property Value](https://github.com/EBISPOT/ejprd-metadata-models/wiki/propertyvalue)
 
-  * [Location](https://github.com/EBISPOT/ejprd-metadata-models/wiki/EJP-Location)
+  * [Location](https://github.com/EBISPOT/ejprd-metadata-models/wiki/EJPRD-Location)
 
 
   * [EUPID](https://github.com/EBISPOT/ejprd-metadata-models/wiki/eupid)
