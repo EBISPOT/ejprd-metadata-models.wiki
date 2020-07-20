@@ -1,5 +1,6 @@
 ### Metadata model figure
 
+```json
 {
 	"codingSystem": {
 		"id": "id",
@@ -12,9 +13,9 @@
 
 		}
 	}
-
 }
 
+```
 ***
 
 ### ShEx

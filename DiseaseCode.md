@@ -1,5 +1,6 @@
 ### Metadata model figure
 
+```json
 {
    "DiseaseCode":{
       "id":"ID",
@@ -8,6 +9,7 @@
       "description":"description"
    }
 }
+```
 ***
 
 ### ShEx
