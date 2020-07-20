@@ -1,5 +1,5 @@
 ### Metadata model figure
-
+```json
 {
   "organisation":{
   "name":"name",
@@ -14,6 +14,7 @@
     }
   }
 }
+```
 
 ***
 

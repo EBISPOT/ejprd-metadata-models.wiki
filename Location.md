@@ -1,5 +1,5 @@
 ### Metadata model figure
-
+```json
 {
   "location":{
     "street": "street",
@@ -8,6 +8,7 @@
     "country": "country"
   }
 }
+```
 ***
 
 ### ShEx
