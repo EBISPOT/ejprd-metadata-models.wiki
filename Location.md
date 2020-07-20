@@ -1,11 +1,13 @@
 ### Metadata model figure
 
-<p align="center">
-    <a href=" " target="_blank">
-        <img src=" ">
-    </a>
-</p>
-
+{
+  "location":{
+    "street": "street",
+    "city": "city",
+    "code": "code",
+    "country": "country"
+  }
+}
 ***
 
 ### ShEx

@@ -1,10 +1,19 @@
 ### Metadata model figure
 
-<p align="center">
-    <a href=" " target="_blank">
-        <img src=" ">
-    </a>
-</p>
+{
+	"codingSystem": {
+		"id": "id",
+		"url": "url",
+		"label": "label",
+		"description": {
+			"catalog-biobank": {
+				"recruiting": "recruiting"
+			}
+
+		}
+	}
+
+}
 
 ***
 

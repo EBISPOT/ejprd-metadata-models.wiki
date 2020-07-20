@@ -1,16 +1,18 @@
 ### Metadata model figure
 
-<p align="center">
-    <a href=" " target="_blank">
-        <img src=" ">
-    </a>
-</p>
-
+{
+   "DiseaseCode":{
+      "id":"ID",
+      "url":"url",
+      "label":"label",
+      "description":"description"
+   }
+}
 ***
 
 ### ShEx
 
-Disease Code 
+Disease Code
 
 ``` ShEx
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -45,7 +47,7 @@ sh:property [
 
 ### Example turtle
 
-An example rdf of Disease Code 
+An example rdf of Disease Code
 
 ```ttl
 

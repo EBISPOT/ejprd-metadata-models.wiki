@@ -1,10 +1,37 @@
 ### Metadata model figure
 
-<p align="center">
-    <a href=" " target="_blank">
-        <img src=" ">
-    </a>
-</p>
+{
+	"PatientRegistryDataset ": {
+		"publisher": "publisher",
+		"title": "title",
+		"populationCoverage": "PopulationCoverage",
+		"theme": "theme",
+		"page": "url"
+	},
+	"organisation": {
+		"name": "name",
+		"facility": "facility",
+		"department": "department",
+		"address": {
+			"location": {
+				"street": "street",
+				"city": "city",
+				"code": "code",
+				"country": "country"
+			}
+		}
+	}
+}
+
+
+
+
+
+
+
+
+
+
 
 ***
 

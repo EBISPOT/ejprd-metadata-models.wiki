@@ -1,13 +1,17 @@
 ```json
 
 {
-   "codingSystem":
-   {
-      "id":"id",
-      "url":"url",
-      "label":"label",
-      "description":"description"
-   }
+	"codingSystem": {
+		"id": "id",
+		"url": "url",
+		"label": "label",
+		"description": {
+			"catalog-biobank": {
+				"recruiting": "recruiting"
+			}
+
+		}
+	}
 
 }
 
