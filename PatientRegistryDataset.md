@@ -1,5 +1,6 @@
 ### Metadata model figure
 
+```json
 {
 	"PatientRegistryDataset ": {
 		"publisher": "publisher",
@@ -22,17 +23,7 @@
 		}
 	}
 }
-
-
-
-
-
-
-
-
-
-
-
+```
 ***
 
 ### ShEx
