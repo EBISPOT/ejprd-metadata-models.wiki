@@ -16,6 +16,10 @@
   * [Location](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Location)
 
 * Updates to  Models
+  * [BioBank](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Biobank)
+
+  * [BioBank](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Biobank-Dataset)
+
   * [Catalog](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Catalog)
 
   * [Catalog-Biobank](https://github.com/EBISPOT/ejprd-metadata-models/wiki/Catalog-Biobank)
