@@ -49,3 +49,7 @@
   * [Code](https://github.com/EBISPOT/ejprd-metadata-models/wiki/code)
 
   * [EJPRD Context](https://github.com/EBISPOT/ejprd-metadata-models/wiki/ejprdcontext)
+
+* DCAT2 Compatible
+
+  * [EJPRD Metadata DCAT2](https://github.com/EBISPOT/ejprd-metadata-models/wiki/DCAT2)
