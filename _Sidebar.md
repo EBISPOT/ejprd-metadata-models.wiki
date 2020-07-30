@@ -3,6 +3,9 @@
   * [Proposed EJPRD-Ontology](https://github.com/EBISPOT/EJP-Ontology/releases/tag/19-11-2019)
   * [List of Ontologies used](https://github.com/EBISPOT/ejprd-metadata-models/wiki/EJPRD_Ontologies_and_Imports)
 * Metadata Modules
+
+  * [BioTools](https://github.com/EBISPOT/ejprd-metadata-models/wiki/BioTools)
+
   * [Catalog of Registries](https://github.com/EBISPOT/ejprd-metadata-models/wiki/CatalogOfRegistries)
 
   * [Patient Registry Dataset](https://github.com/EBISPOT/ejprd-metadata-models/wiki/PatientRegistryDataset)
