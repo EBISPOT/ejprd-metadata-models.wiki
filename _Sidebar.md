@@ -53,3 +53,5 @@
 * DCAT2 Compatible
 
   * [EJPRD Metadata DCAT2](https://github.com/EBISPOT/ejprd-metadata-models/wiki/DCAT2)
+  [EJPRD Metadata DCAT2](https://github.com/EBISPOT/ejprd-metadata-models/wiki/DCAT2_Compliant/VP_Model.p)
+  * [EJPRD Metadata DCAT2](https://github.com/EBISPOT/ejprd-metadata-models/wiki/DCAT2_Compliant/ShExVisualize.png)
